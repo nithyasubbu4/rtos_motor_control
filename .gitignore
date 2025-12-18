@@ -1,0 +1,17 @@
+# Compiled files
+*.o
+*.exe
+rtos_sim
+a.out
+
+# Mac system files
+.DS_Store
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Output files
+output/*.csv
+output/*.txt
